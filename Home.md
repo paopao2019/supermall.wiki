@@ -10,4 +10,4 @@
 
 ### 图片展示-购物车
 
-![购物车](http://81.68.70.69/download/supermall_show/purchase.jpg)
+![购物车](http://81.68.70.69/download/supermall_show/cart.jpg)
